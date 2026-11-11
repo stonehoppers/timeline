@@ -1002,6 +1002,54 @@
       "start": "2026/10/26 04:00 GMT+1",
       "end": "2026/11/02 03:59 GMT+1",
       "type": "double"
+    },
+    {
+      "name": "Where Kristall Roots Run Deep",
+      "start": "2026/11/04 04:00 GMT+1",
+      "end": "2027/01/26 14:59 GMT+1",
+      "type": "exploration"
+    },
+    {
+      "name": "Hour of Ruin",
+      "start": "2026/11/04 04:00 GMT+1",
+      "end": "2026/12/15 14:59 GMT+1",
+      "type": "story"
+    },
+    {
+      "name": "The Grand Defense: Defy the Unjust Judgement",
+      "start": "2026/11/04 04:00 GMT+1",
+      "end": "2026/12/16 03:59 GMT+1",
+      "type": "flagship"
+    },
+    {
+      "name": "Stress Block Smashing Project",
+      "start": "2026/11/20 04:00 GMT+1",
+      "end": "2026/11/30 03:59 GMT+1",
+      "type": ""
+    },
+    {
+      "name": "Frames of Fierce Splendor",
+      "start": "2026/11/27 04:00 GMT+1",
+      "end": "2026/12/07 03:59 GMT+1",
+      "type": ""
+    },
+    {
+      "name": "Ley Line Overflow",
+      "start": "2026/12/07 04:00 GMT+1",
+      "end": "2026/12/14 03:59 GMT+1",
+      "type": "double"
+    },
+    {
+      "name": "Stygian Onslaught",
+      "start": "2026/11/11 04:00 GMT+1",
+      "end": "2026/12/15 03:59 GMT+1",
+      "type": ""
+    },
+    {
+      "name": "Repertoire of Myriad Melodies",
+      "start": "2026/11/04 04:00 GMT+1",
+      "end": "2026/12/15 14:59 GMT+1",
+      "type": ""
     }
   ],
   "hsr": [
