@@ -36,6 +36,8 @@ for (const [game, event] of Object.entries(eventsJSON)) {
         ["free", "🆓"],
         ["double", "2️"],
         ["story", "📖"],
+        ["exploration", "🧭"],
+        ["spending", "🛒"],
       ]);
       name = (icons.get(type) || "") + name;
     }
