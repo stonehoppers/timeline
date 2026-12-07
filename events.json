@@ -2730,13 +2730,13 @@
       "name": "En-Nah' Into Your Lap",
       "start": "2026/12/23 04:00 GMT+1",
       "end": "2027/01/12 03:59 GMT+1",
-      "type": ""
+      "type": "free"
     },
     {
       "name": "Advanced Bounty: Area Patrol",
       "start": "2026/12/14 04:00 GMT+1",
       "end": "2026/12/19 03:59 GMT+1",
-      "type": ""
+      "type": "double"
     }
   ]
 }
