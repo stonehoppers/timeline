@@ -2677,6 +2677,66 @@
       "start": "2026/11/25 04:00 GMT+1",
       "end": "2026/11/30 03:59 GMT+1",
       "type": "double"
+    },
+    {
+      "name": "Lost in a Theatrical Dream",
+      "start": "2026/12/02 04:00 GMT+1",
+      "end": "2027/01/12 03:59 GMT+1",
+      "type": "flagship"
+    },
+    {
+      "name": "Filmgoer Thank-You Gift",
+      "start": "2026/12/02 04:00 GMT+1",
+      "end": "2027/01/13 05:59 GMT+8",
+      "type": "topup"
+    },
+    {
+      "name": "All-New Program",
+      "start": "2026/12/02 04:00 GMT+1",
+      "end": "2027/01/12 03:59 GMT+1",
+      "type": "free"
+    },
+    {
+      "name": "Special Visitor",
+      "start": "2026/12/02 04:00 GMT+1",
+      "end": "2027/02/24 05:59 GMT+8",
+      "type": "free"
+    },
+    {
+      "name": "Starbound Rendezvous",
+      "start": "2026/12/23 04:00 GMT+1",
+      "end": "2027/01/12 03:59 GMT+1",
+      "type": "free"
+    },
+    {
+      "name": "Speak Your Mind Tea Party",
+      "start": "2026/12/09 04:00 GMT+1",
+      "end": "2027/01/04 03:59 GMT+1",
+      "type": ""
+    },
+    {
+      "name": "Unbelievable Heart",
+      "start": "2026/12/16 04:00 GMT+1",
+      "end": "2027/01/04 03:59 GMT+1",
+      "type": ""
+    },
+    {
+      "name": "Operation Maximum Decibels",
+      "start": "2026/12/23 04:00 GMT+1",
+      "end": "2027/01/12 03:59 GMT+1",
+      "type": ""
+    },
+    {
+      "name": "En-Nah' Into Your Lap",
+      "start": "2026/12/23 04:00 GMT+1",
+      "end": "2027/01/12 03:59 GMT+1",
+      "type": ""
+    },
+    {
+      "name": "Advanced Bounty: Area Patrol",
+      "start": "2026/12/14 04:00 GMT+1",
+      "end": "2026/12/19 03:59 GMT+1",
+      "type": ""
     }
   ]
 }
